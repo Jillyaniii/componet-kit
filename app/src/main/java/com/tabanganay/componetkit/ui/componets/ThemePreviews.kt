@@ -79,3 +79,16 @@ private fun KitCardPreview() {
         }
     }
 }
+
+@ThemePreviews
+@Composable
+private fun KitBadgedAvatarPreview() {
+    AppTheme(dynamicColor = false) {
+        Surface {
+            Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                KitBadgedAvatar(name = "Juan Cruz", online = true)
+                KitBadgedAvatar(name = "Maria", online = false)
+            }
+        }
+    }
+}
